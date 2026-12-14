@@ -77,3 +77,32 @@ cd android
 ./gradlew assembleDebug
 ```
 Файл APK будет доступен по пути: `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+
+---
+
+## 📁 Структура проекта
+
+```text
+trautonium/
+├── .github/workflows/               # CI/CD: сборка веб-бандла и Android APK
+├── android/                         # Нативный Android-проект Capacitor
+├── src/
+│   ├── App.jsx                      # Главный интерфейс синтезатора
+│   ├── main.jsx                     # Точка входа React
+│   ├── index.css                    # Глобальные стили (Tailwind)
+│   ├── audio/
+│   │   ├── TrautoniumEngine.js      # WebAudio-движок (субгармоники, форманты)
+│   │   └── presets.js               # Пресеты звучания
+│   └── components/
+│       ├── DynamicsSection.jsx      # Секция динамики и огибающей
+│       ├── FormantFilterSection.jsx # Формантные фильтры
+│       ├── Oscilloscope.jsx         # Осциллограф в реальном времени
+│       ├── PresetBar.jsx            # Панель выбора пресетов
+│       ├── SubharmonicSection.jsx   # Управление субгармониками
+│       ├── VacuumTube.jsx           # Индикация/визуализация лампы
+│       └── WireManual.jsx           # Струнный мануал (Wire Ribbon Controller)
+├── capacitor.config.json            # Конфигурация Capacitor
+├── package.json                     # Зависимости и npm-скрипты
+└── vite.config.js                   # Конфигурация Vite
+```
